@@ -1,7 +1,7 @@
 # apt-file
 
 > `apt` 패키지에서 아직 설치되지 않은 파일 검색.
-> 더 많은 정보: <https://manned.org/apt-file.1>.
+> 더 많은 정보: <https://manned.org/apt-file>.
 
 - 메타데이터 데이터베이스 업데이트:
 
